@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { font-family: 'DM Sans', sans-serif; color: #172b3a; background: #f6f8fb; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea, select { font: inherit; }
+::selection { background: #bcece7; color: #102b46; }
+.soft-grid { background-image: radial-gradient(rgba(19,168,158,.15) 1px, transparent 1px); background-size: 18px 18px; }
+.page-in { animation: pageIn .28s ease-out; }
+@keyframes pageIn { from { opacity: .4; transform: translateY(5px) } to { opacity: 1; transform: translateY(0) } }
