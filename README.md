@@ -27,3 +27,12 @@ Data is stored in the current browser only. Reports are not yet shared between s
 
 ## Assignment stack
 React + Vite + Tailwind CSS + React Router. Reusable components are organized in `src/components`; the form demonstrates controlled inputs and validation; state and localStorage synchronization demonstrate `useState` and `useEffect`.
+
+
+## GitHub Pages deployment
+A GitHub Actions workflow builds the Vite app and deploys the `dist` folder when changes are pushed to `main`. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Then check the **Actions** tab for the deployment run.
+
+The expected site URL is https://iftekharshayem.github.io/Lostlink/ .
+
+## Important privacy and demo note
+The current claim-request flow is a local demonstration. Claim requests, reports, and verification responses are stored in the visitor's own browser and are not delivered to the report owner on another device. Do not use this prototype to exchange sensitive contact or identity information. A real launch requires server-side authorization, database row-level security, and protected private claim data.
