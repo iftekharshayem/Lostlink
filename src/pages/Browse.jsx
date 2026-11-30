@@ -3,7 +3,7 @@ import { Search, SlidersHorizontal, X } from 'lucide-react'
 import { useSearchParams } from 'react-router-dom'
 import { useItems } from '../App'
 import ItemCard from '../components/ItemCard'
-import { Badge, Button, Input } from '../components/ui'
+import { Badge, Button, Input, inputClass } from '../components/ui'
 import { categories, locations } from '../data'
 export default function Browse(){
  const {items}=useItems(); const [params,setParams]=useSearchParams(); const [q,setQ]=useState(''); const [type,setType]=useState(params.get('type')||'all'); const [category,setCategory]=useState('all'); const [location,setLocation]=useState('all')
